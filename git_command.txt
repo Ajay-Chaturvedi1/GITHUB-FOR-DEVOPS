@@ -32,6 +32,6 @@ PS C:\Users\DELL\Desktop\ajay\Github-for-devops> history
   28 dir
   29 git status
   30 hitory
-
-
 PS C:\Users\DELL\Desktop\ajay\Github-for-devops>
+
+this is the changes what i am doing
